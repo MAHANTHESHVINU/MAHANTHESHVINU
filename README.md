@@ -519,7 +519,7 @@ Multimodal AI system that detects policy violations using OCR and Large Language
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=MAHANTHESH&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=MAHANTHESHVINU&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -529,7 +529,7 @@ Multimodal AI system that detects policy violations using OCR and Large Language
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MAHANTHESHVINU&theme=tokyo-night"/>
 
 </p>
 
