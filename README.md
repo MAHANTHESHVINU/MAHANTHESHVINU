@@ -114,13 +114,86 @@ Scalable architectures, distributed systems, caching, databases, load balancing,
 
 ---
 
-🎯 Looking for
+## 🎯 Open to Opportunities
 
-* Software Engineer
-* AI Engineer
-* Machine Learning Engineer
-* Data Analyst
-* Data Scientist
+<div align="center">
+
+### 💼 Currently Seeking
+
+<table>
+<tr>
+<td align="center" width="180">
+
+### 💻 Software Engineer
+
+Designing and building scalable software solutions.
+
+</td>
+
+<td align="center" width="180">
+
+### 🤖 AI Engineer
+
+Developing intelligent applications powered by AI and LLMs.
+
+</td>
+
+<td align="center" width="180">
+
+### 🧠 Machine Learning Engineer
+
+Building predictive models and deploying ML solutions.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### 📊 Data Analyst
+
+Transforming data into meaningful business insights.
+
+</td>
+
+<td align="center">
+
+### 📈 Data Scientist
+
+Applying statistics, machine learning, and analytics to solve real-world problems.
+
+</td>
+
+<td align="center">
+
+### 🚀 Open to Internships & Full-Time Roles
+
+Available for Software, AI, ML, and Data-focused opportunities.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+### 💼 Career Interests
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Software%20Engineer-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/AI%20Engineer-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Data%20Analyst-00599C?style=for-the-badge&logo=tableau&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Data%20Scientist-150458?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</p>
+
 
 ---
 
@@ -134,31 +207,264 @@ Scalable architectures, distributed systems, caching, databases, load balancing,
 
 ---
 
-## AI & Machine Learning
+## 🤖 AI & Machine Learning
 
-* Machine Learning
-* Deep Learning
-* NLP
-* Computer Vision
-* Generative AI
-* Retrieval-Augmented Generation (RAG)
+<p align="center">
 
----
+<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
 
-## Libraries
+<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 
-* Pandas
-* NumPy
-* Scikit-Learn
-* Matplotlib
-* Streamlit
-* GeoPandas
+<img src="https://img.shields.io/badge/Natural%20Language%20Processing-4B0082?style=for-the-badge&logo=spacy&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Computer%20Vision-5C2D91?style=for-the-badge&logo=opencv&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Retrieval--Augmented%20Generation-0A9396?style=for-the-badge&logo=semanticweb&logoColor=white"/>
+
+</p>
 
 ---
 
-## Tools
+<table align="center">
+<tr>
+<td align="center" width="220">
 
-Git • GitHub • VS Code • Jupyter Notebook • Azure AI • Ollama • MySQL • PostgreSQL
+### 🧠 Machine Learning
+
+Building predictive models using supervised and unsupervised learning.
+
+</td>
+
+<td align="center" width="220">
+
+### 🔥 Deep Learning
+
+Designing neural networks for vision, NLP, and intelligent systems.
+
+</td>
+
+<td align="center" width="220">
+
+### 💬 Natural Language Processing
+
+Working with text understanding, language models, and conversational AI.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### 👁️ Computer Vision
+
+Image classification, object detection, OCR, and satellite image analysis.
+
+</td>
+
+<td align="center">
+
+### 🤖 Generative AI
+
+Developing applications powered by Large Language Models (LLMs).
+
+</td>
+
+<td align="center">
+
+### 🔍 Retrieval-Augmented Generation (RAG)
+
+Building AI systems with semantic search, embeddings, vector databases, and knowledge retrieval.
+
+</td>
+</tr>
+</table>
+
+
+---
+
+## 📚 Libraries & Frameworks
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=geopandas&logoColor=white"/>
+
+</p>
+
+---
+
+<table align="center">
+<tr>
+
+<td align="center" width="220">
+
+### 🐼 Pandas
+
+Data manipulation, preprocessing, and analysis.
+
+</td>
+
+<td align="center" width="220">
+
+### 🔢 NumPy
+
+Numerical computing and efficient array operations.
+
+</td>
+
+<td align="center" width="220">
+
+### 🤖 Scikit-Learn
+
+Machine learning algorithms, preprocessing, and model evaluation.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+### 📈 Matplotlib
+
+Data visualization and exploratory data analysis.
+
+</td>
+
+<td align="center">
+
+### ⚡ Streamlit
+
+Interactive web applications and ML dashboards.
+
+</td>
+
+<td align="center">
+
+### 🌍 GeoPandas
+
+Geospatial data processing and mapping for GIS applications.
+
+</td>
+
+</tr>
+
+</table>
+
+
+---
+
+## 🛠️ Tools & Platforms
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+</p>
+
+---
+
+<table align="center">
+<tr>
+
+<td align="center" width="200">
+
+### 🌿 Git
+
+Version control and collaborative development.
+
+</td>
+
+<td align="center" width="200">
+
+### 🐙 GitHub
+
+Repository hosting, collaboration, and CI/CD workflows.
+
+</td>
+
+<td align="center" width="200">
+
+### 💻 VS Code
+
+Primary IDE for software and AI development.
+
+</td>
+
+<td align="center" width="200">
+
+### 📒 Jupyter Notebook
+
+Interactive notebooks for data science and experimentation.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+### ☁️ Microsoft Azure
+
+Cloud services, AI, and deployment.
+
+</td>
+
+<td align="center">
+
+### 🦙 Ollama
+
+Running and experimenting with local Large Language Models.
+
+</td>
+
+<td align="center">
+
+### 🗄️ MySQL
+
+Relational database design and SQL development.
+
+</td>
+
+<td align="center">
+
+### 🐘 PostgreSQL
+
+Advanced SQL, analytics, and enterprise database solutions.
+
+</td>
+
+</tr>
+
+</table>
+
 
 ---
 
@@ -213,7 +519,7 @@ Multimodal AI system that detects policy violations using OCR and Large Language
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=MAHANTHESH&theme=tokyonight&hide_border=true"/>
 
 </p>
 
