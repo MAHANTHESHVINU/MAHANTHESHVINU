@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Vinu
 
-<!--
-**MAHANTHESHVINU/MAHANTHESHVINU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year AIML Student
+💻 AI | Machine Learning | Data Analytics
+🌱 Currently learning LLMOps, RAG, LangGraph
+🚀 Building AI-powered projects
 
-Here are some ideas to get you started:
+## 🛠 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Java
+- SQL
+- Git & GitHub
+- Machine Learning
+- Streamlit
+- LangChain
+- Azure
+
+## 📂 Featured Projects
+
+- 🌾 ASTRAVA – Crop Yield Prediction using Satellite Data
+- 🤖 Sentinel – AI Business Intelligence Platform
+- 🎥 Multimodal RAG Video Compliance System
+
+## 📫 Connect with me
+
+- LinkedIn: https://linkedin.com/in/your-link
+- Email: your@email.com
