@@ -20,15 +20,99 @@
 
 💡 Passionate about solving real-world problems using AI, Machine Learning, Data Analytics, and Full Stack Development.
 
-🌱 Currently learning
+## 🌱 Currently Learning
 
-* Generative AI
-* RAG Applications
-* LangChain
-* LangGraph
-* Azure AI
-* Backend Development
-* System Design
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=azure,nodejs,java,python,git,github,vscode,mysql&theme=dark" />
+
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="170">
+
+### 🤖 Generative AI
+
+Building AI-powered applications with LLMs.
+
+</td>
+
+<td align="center" width="170">
+
+### 🔍 RAG
+
+Retrieval-Augmented Generation using vector databases and semantic search.
+
+</td>
+
+<td align="center" width="170">
+
+### ⛓️ LangChain
+
+Developing intelligent AI workflows and agents.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+### 🕸️ LangGraph
+
+Building stateful multi-agent AI systems.
+
+</td>
+
+<td align="center">
+
+### ☁️ Azure AI
+
+Deploying AI solutions using Microsoft Azure.
+
+</td>
+
+<td align="center">
+
+### ⚙️ Backend Development
+
+REST APIs, authentication, databases, and scalable backend architecture.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td colspan="3" align="center">
+
+### 🏗️ System Design
+
+Scalable architectures, distributed systems, caching, databases, load balancing, and microservices.
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+## 📚 Learning Progress
+
+| Technology             | Progress       |
+| ---------------------- | -------------- |
+| 🤖 Generative AI       | ████████░░ 80% |
+| 🔍 RAG                 | ███████░░░ 70% |
+| ⛓️ LangChain           | ███████░░░ 70% |
+| 🕸️ LangGraph          | ██████░░░░ 60% |
+| ☁️ Azure AI            | ██████░░░░ 60% |
+| ⚙️ Backend Development | ███████░░░ 70% |
+| 🏗️ System Design      | █████░░░░░ 50% |
+
+---
 
 🎯 Looking for
 
