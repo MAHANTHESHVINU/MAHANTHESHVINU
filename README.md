@@ -81,7 +81,7 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td>
 
 <h3>🎥 NEXUS COMPLY</h3>
 <b>Multimodal Video Compliance Analysis</b>
@@ -100,7 +100,9 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 <p><b>Links:</b> Repository and live demo are not included in the resume.</p>
 
 </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td>
 
 <h3>💰 AI FINANCE CONTROLLER</h3>
 <b>Financial Reconciliation</b>
