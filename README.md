@@ -79,31 +79,49 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 ## Projects
 
-### 1. NEXUS COMPLY — Multimodal Video Compliance Analysis
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-> AI-powered video analysis for policy compliance across speech and on-screen text.
+<h3>🎥 NEXUS COMPLY</h3>
+<b>Multimodal Video Compliance Analysis</b>
+<blockquote>AI-powered analysis of video speech and on-screen text for policy compliance.</blockquote>
+<b>What it does</b>
+<ul>
+  <li>🔍 Detects policy issues across speech and visual text</li>
+  <li>🧠 Uses RAG and LangGraph for evidence-based verification</li>
+  <li>☁️ Retrieves policy context with Azure AI Search and Azure OpenAI</li>
+</ul>
+<b>Technology</b><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"/>
+<br/><code>LangGraph</code> · <code>Azure OpenAI</code> · <code>RAG</code> · <code>OCR</code>
+<p><b>Links:</b> Repository and live demo are not included in the resume.</p>
 
-- Analyzes video speech and on-screen text for policy compliance.
-- Uses RAG and LangGraph workflows for evidence-based analysis and verification.
-- Integrates Azure AI Search and Azure OpenAI for policy retrieval and contextual analysis.
+</td>
+    <td width="50%" valign="top">
 
-**Stack:** `Python` · `FastAPI` · `React` · `LangGraph` · `Azure OpenAI` · `RAG` · `OCR`
+<h3>💰 AI FINANCE CONTROLLER</h3>
+<b>Financial Reconciliation</b>
+<blockquote>Automated reconciliation of invoices, payments, and bank transactions.</blockquote>
+<b>What it does</b>
+<ul>
+  <li>✅ Identifies missing, duplicate, and mismatched transactions</li>
+  <li>🤖 Uses Ollama for exception explanations</li>
+  <li>📋 Recommends actions for investigation</li>
+</ul>
+<b>Technology</b><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"/>
+<br/><code>Pandas</code> · <code>Ollama</code>
+<p><b>Impact:</b> <b>80% matching</b> on a 100-invoice sample dataset</p>
+<p><b>Links:</b> Repository is not included in the resume.</p>
 
-**Links:** GitHub repository and live demo links are not included in the resume.
-
----
-
-### 2. AI Finance Controller — Financial Reconciliation
-
-> Automated reconciliation for invoices, payments, and bank transactions.
-
-- Detects missing transactions, duplicates, and amount mismatches.
-- Uses Ollama for AI-powered exception explanations and investigation recommendations.
-- **Result:** achieved 80% matching on a 100-invoice sample dataset.
-
-**Stack:** `Python` · `FastAPI` · `React` · `Pandas` · `Ollama`
-
-**Links:** GitHub repository link is not included in the resume.
+</td>
+  </tr>
+</table>
 
 ---
 
