@@ -129,19 +129,21 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 ## Certifications
 
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle
-- Fortinet Certified Fundamentals Cybersecurity — Fortinet
-- Data Analytics using R — Beginner — Infosys Springboard
-- Cloud Computing and Distributed Systems — Indian Institute of Technology, Kanpur
-- Hands-On Developers Guide to MongoDB 4.0 — Infosys Springboard
-- Introduction to Data Science — Infosys Springboard
-- Introduction to Generative AI — Simplilearn
-- Mastercard — Cybersecurity Job Simulation — Forage
-- Introduction to Cybersecurity — Cisco
-- Artificial Intelligence Fundamentals — IBM
-- C Programming and Assembly Language — Indian Institute of Technology, Madras
-- Mathematical Foundations of Machine Learning — Indian Institute of Science, Bengaluru
-- Discovering the Autonomous Enterprise — SAP
+| Organization | Certification |
+|---|---|
+| <img src="https://cdn.simpleicons.org/oracle/F80000" width="42" height="42" alt="Oracle logo" /> | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate |
+| <img src="https://cdn.simpleicons.org/fortinet/EE3124" width="42" height="42" alt="Fortinet logo" /> | Fortinet Certified Fundamentals Cybersecurity |
+| <img src="https://cdn.simpleicons.org/infosys/007CC3" width="42" height="42" alt="Infosys logo" /> | Data Analytics using R — Beginner |
+| <img src="https://img.shields.io/badge/IIT-Kanpur-1F4E79?style=flat-square" alt="IIT Kanpur" /> | Cloud Computing and Distributed Systems |
+| <img src="https://cdn.simpleicons.org/infosys/007CC3" width="42" height="42" alt="Infosys logo" /> | Hands-On Developers Guide to MongoDB 4.0 |
+| <img src="https://cdn.simpleicons.org/infosys/007CC3" width="42" height="42" alt="Infosys logo" /> | Introduction to Data Science |
+| <img src="https://img.shields.io/badge/Simplilearn-EE6F2D?style=flat-square" alt="Simplilearn" /> | Introduction to Generative AI |
+| <img src="https://cdn.simpleicons.org/mastercard/EB001B" width="42" height="42" alt="Mastercard logo" /> | Cybersecurity Job Simulation — Forage |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="42" height="42" alt="Cisco logo" /> | Introduction to Cybersecurity |
+| <img src="https://cdn.simpleicons.org/ibm/1261FE" width="42" height="42" alt="IBM logo" /> | Artificial Intelligence Fundamentals |
+| <img src="https://img.shields.io/badge/IIT-Madras-8B2635?style=flat-square" alt="IIT Madras" /> | C Programming and Assembly Language |
+| <img src="https://img.shields.io/badge/IISc-Bengaluru-8A1538?style=flat-square" alt="IISc Bengaluru" /> | Mathematical Foundations of Machine Learning |
+| <img src="https://cdn.simpleicons.org/sap/0FAAFF" width="42" height="42" alt="SAP logo" /> | Discovering the Autonomous Enterprise |
 
 ---
 
