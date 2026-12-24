@@ -27,7 +27,7 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 | Qualification | Logo | Institution | Score | Period |
 |---|---|---|---:|---:|
-| Bachelor of Engineering — AIML | <img src="https://www.google.com/s2/favicons?domain=hkbk.edu.in&amp;sz=128" width="42" height="42" alt="HKBK logo" /> | HKBK College of Engineering, Bengaluru | **8.7 CGPA** | 2023–2027 |
+| Bachelor of Engineering — AIML | <img src="https://hkbk.edu.in/favicon.ico" width="42" height="42" alt="HKBK logo" /> | HKBK College of Engineering, Bengaluru | **8.7 CGPA** | 2023–2027 |
 | Pre-University — PCMB | <img src="https://img.shields.io/badge/Vidya_Jyothi-1F4E79?style=flat-square" alt="Vidya Jyothi logo" /> | Vidya Jyothi PU College, Kolar | **84.5%** | 2020–2022 |
 | SSLC — Karnataka State Board | <img src="https://img.shields.io/badge/Chinmaya-8A1538?style=flat-square" alt="Chinmaya logo" /> | Chinmaya Grameena Vidyalaya, Kolar | **95.6%** | 2019–2020 |
 
