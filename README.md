@@ -131,7 +131,7 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 | Organization | Certification |
 |---|---|
-| <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle logo" /> | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate |
+| <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&amp;logo=oracle&amp;logoColor=white" alt="Oracle logo" /> | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate |
 | <img src="https://cdn.simpleicons.org/fortinet/EE3124" width="42" height="42" alt="Fortinet logo" /> | Fortinet Certified Fundamentals Cybersecurity |
 | <img src="https://cdn.simpleicons.org/infosys/007CC3" width="42" height="42" alt="Infosys logo" /> | Data Analytics using R — Beginner |
 | <img src="https://img.shields.io/badge/IIT-Kanpur-1F4E79?style=flat-square" alt="IIT Kanpur" /> | Cloud Computing and Distributed Systems |
@@ -140,7 +140,7 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 | <img src="https://img.shields.io/badge/Simplilearn-EE6F2D?style=flat-square" alt="Simplilearn" /> | Introduction to Generative AI |
 | <img src="https://cdn.simpleicons.org/mastercard/EB001B" width="42" height="42" alt="Mastercard logo" /> | Cybersecurity Job Simulation — Forage |
 | <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="42" height="42" alt="Cisco logo" /> | Introduction to Cybersecurity |
-| <img src="https://img.shields.io/badge/IBM-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM logo" /> | Artificial Intelligence Fundamentals |
+| <img src="https://img.shields.io/badge/IBM-1261FE?style=flat-square&amp;logo=ibm&amp;logoColor=white" alt="IBM logo" /> | Artificial Intelligence Fundamentals |
 | <img src="https://img.shields.io/badge/IIT-Madras-8B2635?style=flat-square" alt="IIT Madras" /> | C Programming and Assembly Language |
 | <img src="https://img.shields.io/badge/IISc-Bengaluru-8A1538?style=flat-square" alt="IISc Bengaluru" /> | Mathematical Foundations of Machine Learning |
 | <img src="https://cdn.simpleicons.org/sap/0FAAFF" width="42" height="42" alt="SAP logo" /> | Discovering the Autonomous Enterprise |
