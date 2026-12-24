@@ -23,17 +23,23 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 ---
 
-## Education
+<h2 align="center">Education</h2>
+
+<div align="center">
 
 | Qualification | Institution | Score | Period |
-|---|---|---:|---:|
+|:---:|:---:|:---:|:---:|
 | Bachelor of Engineering — AIML | HKBK College of Engineering, Bengaluru | **8.7 CGPA** | 2023–2027 |
 | Pre-University — PCMB | Vidya Jyothi PU College, Kolar | **84.5%** | 2020–2022 |
 | SSLC — Karnataka State Board | Chinmaya Grameena Vidyalaya, Kolar | **95.6%** | 2019–2020 |
 
+</div>
+
 ---
 
-## Core Skills
+<h2 align="center">Core Skills</h2>
+
+<div align="center">
 
 ### Programming
 
@@ -75,13 +81,15 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 
 **Soft Skills:** Problem Solving · Communication · Quick Adaptability · Leadership · Team Collaboration
 
+</div>
+
 ---
 
-## Projects
+<h2 align="center">Projects</h2>
 
-<table>
+<table align="center">
   <tr>
-    <td>
+    <td align="center">
 
 <h3>🎥 NEXUS COMPLY</h3>
 <b>Multimodal Video Compliance Analysis</b>
@@ -102,7 +110,7 @@ AI & ML Engineering student with strong programming, data analysis, automation, 
 </td>
   </tr>
   <tr>
-    <td>
+    <td align="center">
 
 <h3>💰 AI FINANCE CONTROLLER</h3>
 <b>Financial Reconciliation</b>
